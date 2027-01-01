@@ -1,4 +1,4 @@
-# Desafio Criativo DIO: Do Alerta à Resposta — Prompt para Investigar um Achado do Amazon GuardDuty
+# Desafio Criativo DIO: Do Alerta à Resposta - Prompt para Investigar um Achado do Amazon GuardDuty
 
 Este documento reúne a construção passo a passo e o prompt final consolidado para investigar o achado **`Policy:IAMUser/RootCredentialUsage`** no **Amazon GuardDuty**, garantindo separação entre fatos e hipóteses, indicação exata de fontes de evidência na AWS e contenção segura.
 
